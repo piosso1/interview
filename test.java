@@ -8,5 +8,6 @@ public class test {
         System.out.println(test);
         System.out.println(test);
         System.out.println(123456);
+        System.out.println(222222);
     }
 }
